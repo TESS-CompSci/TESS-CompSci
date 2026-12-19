@@ -1,3 +1,5 @@
+![TESS.exe Cosmic Banner](tess-banner.png)
+
 # 🌌 TESS.exe | Mission Control
 
 <div align="center">
